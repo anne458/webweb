@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us – ShoeMore</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    nav {
+      background-color: #34495e;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #2c3e50;
+    }
+
+    .about-us {
+      background: #ffffff url('https://www.transparenttextures.com/patterns/pw-maze-white.png') repeat;
+      padding: 50px 20px;
+      max-width: 960px;
+      margin: 50px auto;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .about-us h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      color: #2c3e50;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .about-us h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 3px;
+      background-color: #3498db;
+      margin: 10px auto 0;
+      border-radius: 5px;
+    }
+
+    .about-us p {
+      color: #444;
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .about-us em {
+      color: #2c3e50;
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        padding: 10px;
+        border-top: 1px solid #2c3e50;
+      }
+
+      .about-us {
+        padding: 30px 15px;
+      }
+
+      .about-us h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body background="backphoto.jpg">
+
+  <header>
+    <h1>ShoeMore</h1>
+  </header>
+
+  <nav>
+   <nav>
+  <a href="index.html">Home</a>
+  <a href="product.html">Shop</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="faqs.html">FAQs</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="news.html">News</a>
+  <a href="service.html">Service</a>
+  <a href="web.html">Web Designer</a>
+  <a href="mv.html">Mission And Vision</a>
+</nav>
+
+<style>
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* center the links */
+    background-color: #2980b9;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    gap: 12px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  nav a:hover,
+  nav a:focus {
+    background-color: #1f5f8b;
+    color: #f1c40f;
+  }
+
+  /* Responsive: stack nav links vertically on small screens */
+  @media (max-width: 700px) {
+    nav {
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    nav a {
+      width: 100%;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 1.1em;
+    }
+  }
+</style>
+
+    
+  </nav>
+
+  <section class="about-us">
+    <div class="about-container">
+      <h2>About Us</h2>
+      <p>At <strong>ShoeMore</strong>, we believe that a great pair of shoes can take you anywhere. Founded with a passion for quality and comfort, our store offers a carefully curated selection of footwear that blends timeless design with everyday wearability.</p>
+      
+      <p>Whether you're looking for stylish sneakers, classic leather shoes, or something in between, our team is here to help you find the perfect fit. We partner with trusted brands and independent makers to bring you shoes that stand out—for all the right reasons.</p>
+      
+      <p>From our local shop to our online store, we’re committed to providing exceptional customer service, quick delivery, and a seamless shopping experience. Thank you for choosing us to walk with you on your journey.</p>
+
+      <p><em>Your feet deserve the best. Let us help you put your best foot forward.</em></p>
+    </div>
+  </section>
+
+</body>
+</html>

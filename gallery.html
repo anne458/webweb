@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="styles.css">
+  <title>Shoe Gallery</title>
+  <style>
+    
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f2f5;
+      color: #333;
+      background-image: url('backphoto.jpg');
+    }
+
+    header {
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: white;
+      padding: 50px 20px 70px; /* extra bottom padding for button */
+      text-align: center;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    .home-button {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: #f1c40f;
+      color: #2c3e50;
+      padding: 10px 18px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background-color 0.3s ease;
+    }
+
+    .home-button:hover {
+      background-color: #d4ac0d;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .gallery-item {
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .caption {
+      padding: 15px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 1em;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+      }
+      .home-button {
+        top: 10px;
+        left: 10px;
+        padding: 8px 14px;
+        font-size: 0.9rem;
+      }
+      
+      .navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px 0;
+  background-color: rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(4px);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.nav-link.home {
+  background-color: #f1c40f;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.nav-link.home:hover {
+  background-color: #d4ac0d;
+}
+
+.header-content {
+  margin-top: 90px; /* To give space below nav */
+}
+
+header h1 {
+  margin: 10px 0 5px;
+  font-size: 2.8em;
+}
+
+header p {
+  font-size: 1.2em;
+  margin-top: 0;
+}
+
+    }
+  </style>
+</head>
+<body background="backphoto.jpg">
+<nav>
+  <a href="index.html">Home</a>
+  <a href="product.html">Shop</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="faqs.html">FAQs</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="news.html">News</a>
+  <a href="service.html">Service</a>
+  <a href="web.html">Web Designer</a>
+  <a href="mv.html">Mission And Vision</a>
+</nav>
+
+<style>
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* center the links */
+    background-color: #2980b9;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    gap: 12px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  nav a:hover,
+  nav a:focus {
+    background-color: #1f5f8b;
+    color: #f1c40f;
+  }
+
+  /* Responsive: stack nav links vertically on small screens */
+  @media (max-width: 700px) {
+    nav {
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    nav a {
+      width: 100%;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 1.1em;
+    }
+  }
+  header {
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  color: white;
+  padding: 50px 20px 70px;
+  position: relative;
+}
+
+header h1, header p {
+  text-align: center;
+  margin: 0 auto;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+    text-align: center;
+}
+
+
+
+</style>
+
+
+
+
+    <h1>Shoe Gallery</h1>
+    <p>Step into style — Explore our exclusive collection</p>
+  </header>
+
+  <div class="gallery">
+    <div class="gallery-item">
+      <img src="airmaxx.jpeg" alt="Nike Air Max">
+      <div class="caption">Nike Air Max</div>
+    </div>
+    <div class="gallery-item">
+      <img src="J4.jpeg" alt="Air Jordan 4">
+      <div class="caption">Air Jordan 4</div>
+    </div>
+    <div class="gallery-item">
+      <img src="lbj.webp" alt="LeBron Series">
+      <div class="caption">LeBron Series</div>
+    </div>
+    <div class="gallery-item">
+      <img src="travis.webp" alt="Travis Scott x Nike">
+      <div class="caption">Travis Scott x Nike</div>
+    </div>
+    <div class="gallery-item">
+      <img src="ultraboost.jpg" alt="Adidas Ultraboost">
+      <div class="caption">Adidas Ultraboost</div>
+    </div>
+    <div class="gallery-item">
+      <img src="sc.png" alt="Curry Flow">
+      <div class="caption">Curry Flow</div>
+    </div>
+    <div class="gallery-item">
+      <img src="kobe.jpeg" alt="Kobe Bryant Series">
+      <div class="caption">Kobe Bryant Series</div>
+    </div>
+    <div class="gallery-item">
+      <img src="jajaja.jpeg" alt="Limited Edition">
+      <div class="caption">Janoski</div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 ShoeBrand | Designed by Your Name
+  </footer>
+
+</body>
+</html>

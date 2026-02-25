@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shoe Store FAQs</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .faq-section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .faq-section h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    /* New Home button styles */
+    .home-button {
+      display: inline-block;
+      margin-bottom: 20px;
+      padding: 10px 20px;
+      background-color: #2980b9;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .home-button:hover {
+      background-color: #1c5980;
+    }
+
+    .faq {
+      margin-bottom: 20px;
+    }
+
+    .question {
+      font-weight: bold;
+      color: #2980b9;
+      cursor: pointer;
+      margin-bottom: 5px;
+    }
+
+    .answer {
+      display: none;
+      color: #333;
+      padding-left: 10px;
+    }
+
+    .faq.open .answer {
+      display: block;
+    }
+  </style>
+</head>
+<body background="backphoto.jpg">
+
+  <div class="faq-section">
+    <nav>
+  <a href="index.html">Home</a>
+  <a href="product.html">Shop</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="faqs.html">FAQs</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="news.html">News</a>
+  <a href="service.html">Service</a>
+  <a href="web.html">Web Designer</a>
+  <a href="mv.html">Mission And Vision</a>
+</nav>
+
+<style>
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* center the links */
+    background-color: #2980b9;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    gap: 12px;
+  }
+
+  nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+
+  nav a:hover,
+  nav a:focus {
+    background-color: #1f5f8b;
+    color: #f1c40f;
+  }
+
+  /* Responsive: stack nav links vertically on small screens */
+  @media (max-width: 700px) {
+    nav {
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    nav a {
+      width: 100%;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 1.1em;
+    }
+  }
+</style>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq">
+      <div class="question">👟 What sizes do you carry?</div>
+      <div class="answer">We carry sizes for men, women, and children — ranging from toddler size 5 to adult size 13, including half sizes and wide fits.</div>
+    </div>
+
+    <div class="faq">
+      <div class="question">📦 What is your return policy?</div>
+      <div class="answer">We offer a 14-day return policy for unworn shoes with original packaging and receipt. Exchanges are also available in-store.</div>
+    </div>
+
+    <div class="faq">
+      <div class="question">🚚 How long does delivery take?</div>
+      <div class="answer">Standard shipping takes 3–5 business days. Express delivery options are available at checkout.</div>
+    </div>
+
+    <div class="faq">
+      <div class="question">💳 What payment methods do you accept?</div>
+      <div class="answer">We accept credit/debit cards, PayPal, and mobile payments like Apple Pay and Google Pay.</div>
+    </div>
+  </div>
+
+  <script>
+    const faqs = document.querySelectorAll(".faq");
+    faqs.forEach(faq => {
+      faq.addEventListener("click", () => {
+        faq.classList.toggle("open");
+      });
+    });
+  </script>
+
+</body>
+</html>
